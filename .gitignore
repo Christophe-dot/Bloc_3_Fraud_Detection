@@ -1,4 +1,5 @@
 .venv
 data/
+EDA/
 .env
 README_ref.md
